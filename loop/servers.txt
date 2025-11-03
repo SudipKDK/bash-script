@@ -1,0 +1,4 @@
+# Content of servers.txt:
+# server1.example.com
+# server2.example.com
+# backup-server.example.com
